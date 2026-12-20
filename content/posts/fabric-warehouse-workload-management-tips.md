@@ -1,6 +1,6 @@
 ---
 title: "Fabric Warehouse Workload Management: 9 Tips, from SQL Pools to Capacity"
-date: 2026-12-21
+date: 2026-12-21T00:00:00+01:00
 draft: false
 description: "Practical tips for workload and capacity management in Fabric Warehouse and SQL analytics endpoint: how to split the compute with custom SQL pools, find the query that blocks the others, and protect the capacity behind it."
 tags: ["Microsoft Fabric", "Fabric Warehouse", "Capacity", "Workload Management", "Monitoring", "T-SQL"]
