@@ -17,6 +17,7 @@ enableRobotsTXT = true
   ShowBreadCrumbs = true
   ShowToc = true
   TocOpen = false
+  goatcounter = "fabric-in-practice"
 
   [params.homeInfoParams]
     Title = "Fabric in Practice"

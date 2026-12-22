@@ -1,0 +1,6 @@
+{{- /* GoatCounter analytics: no cookies, so no consent banner needed. Only in production builds. */ -}}
+{{- with site.Params.goatcounter }}
+{{- if hugo.IsProduction | or (eq site.Params.env "production") }}
+<script data-goatcounter="https://{{ . }}.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+{{- end }}
+{{- end }}
